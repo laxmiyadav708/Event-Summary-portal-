@@ -1,0 +1,18 @@
+# Node modules
+frontend/node_modules/
+backend/node_modules/
+
+# Build outputs
+frontend/dist/
+frontend/build/
+frontend/.next/
+
+# Environment & DB
+backend/.env
+backend/database.db
+
+# Cache
+*.log
+.cache/
+
+
